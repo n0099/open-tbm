@@ -23,7 +23,7 @@
         "symfony/monolog-bundle": "^3.11.1",
         "symfony/property-access": "^7.4.8",
         "symfony/runtime": "^7.4.8",
-        "symfony/serializer": "^7.4.8",
+        "symfony/serializer": "^7.4.23",
         "symfony/stopwatch": "^7.4.8",
         "symfony/twig-bundle": "^7.4.8",
         "symfony/validator": "^7.4.23",
